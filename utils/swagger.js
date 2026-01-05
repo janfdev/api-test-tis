@@ -9,10 +9,10 @@ const options = {
       description: "API Documentation for API Public",
     },
     servers: [
-      //   {
-      //     url: "https://api-ojan.vercel.app/api",
-      //     description: "Production Server",
-      //   },
+      {
+        url: "https://api-ojan.vercel.app/api",
+        description: "Production Server",
+      },
       {
         url: "http://localhost:3000/api",
         description: "Development Server",
