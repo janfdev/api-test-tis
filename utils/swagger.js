@@ -10,7 +10,7 @@ const options = {
     },
     servers: [
       {
-        url: "https://api-ojan.vercel.app/api",
+        url: "https://api.rizqinoorfauzan.my.id/api",
         description: "Production Server",
       },
       {
