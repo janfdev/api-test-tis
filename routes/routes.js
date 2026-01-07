@@ -53,7 +53,7 @@ router.post("/auth/register", validateRegister, registerController.register);
  *             type: object
  *             required:
  *               - email
- *               - email
+ *               - password
  *             properties:
  *               email:
  *                 type: string
@@ -66,15 +66,15 @@ router.post("/auth/register", validateRegister, registerController.register);
  *           application/json:
  *             schema:
  *               type: object
- *             properties:
- *               token:
- *                 type: string
- *               id:
- *                 type: integer
- *               name:
- *                 type: string
- *               email:
- *                 type: string
+ *               properties:
+ *                 token:
+ *                   type: string
+ *                 id:
+ *                   type: integer
+ *                 name:
+ *                   type: string
+ *                 email:
+ *                   type: string
  *       400:
  *         description: Invalid credentials
  */
@@ -93,6 +93,15 @@ router.post("/auth/login", validateLogin, loginController.login);
  *           application/json:
  *             schema:
  *               type: array
+ *               items:
+ *                 type: object
+ *                 properties:
+ *                   id:
+ *                     type: integer
+ *                   name:
+ *                     type: string
+ *                   email:
+ *                     type: string
  *       400:
  *         description: Invalid credentials
  */
