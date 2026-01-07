@@ -44,7 +44,7 @@ app.get("/docs", (req, res) => {
     <head>
       <meta charset="utf-8" />
       <meta name="viewport" content="width=device-width, initial-scale=1" />
-      <title>Dapur AI API Documentation</title>
+      <title>API Public TESTING Documentation by Ojan</title>
       <link rel="stylesheet" href="https://unpkg.com/swagger-ui-dist@5.11.0/swagger-ui.css" />
     </head>
     <body>
